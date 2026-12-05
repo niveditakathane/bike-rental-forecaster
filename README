@@ -1,0 +1,98 @@
+# Bike Rental Prediction Using Machine Learning
+
+## Project Overview
+
+This project focuses on predicting the total number of bike rentals using Machine Learning techniques. It uses historical bike-sharing data to understand how different factors, such as season, month, weekday, temperature, and working days, affect bike rental demand.
+
+The main goal of this project is to build a model that can predict bike rental demand based on different environmental and calendar-related features.
+
+## Dataset
+
+- Dataset: Bike Sharing Dataset
+- File used: `day.csv`
+- Data contains daily bike rental information.
+- Target variable: `cnt` (total number of bike rentals).
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Joblib
+
+## Project Workflow
+
+### 1. Data Loading
+
+Loaded the bike rental dataset using Pandas and explored the first few rows, dataset information, statistical summary, and shape.
+
+### 2. Data Cleaning
+
+- Checked for missing values.
+- Removed duplicate records.
+- Prepared the dataset for analysis and model training.
+
+### 3. Exploratory Data Analysis (EDA)
+
+Created visualizations to understand bike rental patterns:
+
+- Bike rentals by season.
+- Bike rentals by month.
+- Bike rentals by weekday.
+- Bike rentals based on temperature.
+- Working days versus bike rentals.
+
+### 4. Feature Selection
+
+Selected relevant input features and separated the target variable (`cnt`).
+
+Removed unnecessary columns such as `instant`, `dteday`, `casual`, `registered`, and `cnt` from the input dataset.
+
+### 5. Model Training
+
+Split the dataset into 80% training data and 20% testing data.
+
+Trained two Machine Learning models:
+
+- Linear Regression
+- Random Forest Regressor
+
+### 6. Model Evaluation
+
+Evaluated both models using:
+
+- Mean Squared Error (MSE)
+- Mean Absolute Error (MAE)
+- R² Score
+
+Compared their performance to identify the better-performing model.
+
+### 7. Model Saving
+
+Used Joblib to save the trained Random Forest model as:
+
+`bike_rental_model.pkl`
+
+## Results
+
+The performance of Linear Regression and Random Forest Regression was compared using evaluation metrics. The model with the better R² score was considered the better-performing model on the test dataset.
+
+## Conclusion
+
+This project helped me understand the complete Machine Learning workflow, including data cleaning, data visualization, feature selection, model training, evaluation, and model saving. It also helped me gain practical experience with Python libraries and regression algorithms.
+
+## Future Improvements
+
+- Build a simple web application using Flask or Streamlit.
+- Add a feature to predict bike rentals using user input.
+- Improve model performance through hyperparameter tuning.
+- Deploy the trained model for real-world use.
+
+## Author
+
+Nivedita Arun kathane (BTech CSE-AIML)
+
+**Project:** Bike Rental Prediction Using Machine Learning
